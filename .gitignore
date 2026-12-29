@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+data/
+loan.csv
+lendingclub_score_outputs/
