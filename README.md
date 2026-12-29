@@ -15,6 +15,14 @@ The notebook includes validation and independent test evaluation, repeated strat
 
 The notebook was exported with code and markdown only. Cell outputs and execution counts were removed before publication. It writes scoring and ranking audit files under /kaggle/working/lendingclub_score_outputs/ when run. The source loan data and generated record-level outputs are not included in this repository.
 
+## Home Credit experiment
+
+[home-credit.ipynb](home-credit.ipynb) studies Logistic Regression, Random Forest, and XGBoost using 20, 15, 10, and 5 original predictors. It includes chronological training, validation, and held-out test splits; forward validation; calibration; model interpretation; probability-to-score conversion; and an audit of the mutual-information ranking and retained variables. The notebook has 60 code cells, including the final STEP57 export.
+
+To run it, open the notebook in Kaggle and attach the [Home Credit - Credit Risk Model Stability](https://www.kaggle.com/competitions/home-credit-credit-risk-model-stability) competition data. The notebook expects `/kaggle/input/competitions/home-credit-credit-risk-model-stability/` and writes generated files under `/kaggle/working/`. It uses pandas, NumPy, PyArrow, scikit-learn, XGBoost, Matplotlib, and IPython.
+
+The published notebook retains code and cell metadata while removing saved outputs and execution counts. The competition data, record-level predictions, and generated results are not included in this repository.
+
 ## Experimental scope
 
 The feature subsets and model settings are reused across the later score analysis. Score conversion does not retrain or recalibrate the models. The notebook is intended as a reproducible research record, not an operational lending decision system.

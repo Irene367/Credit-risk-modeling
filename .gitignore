@@ -5,3 +5,4 @@ __pycache__/
 data/
 loan.csv
 lendingclub_score_outputs/
+homecredit_*
